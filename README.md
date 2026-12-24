@@ -8,7 +8,7 @@
 
 # Manage contracts in Blueclause with your AI assistant
 
-[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management). Ask your assistant which contracts need attention in the next 90 days, how much a renewal will cost or who still needs to sign.
+[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management). Build your first register, compare a legacy export with the new records or find out what changed since last month. Ask your assistant which agreements need attention in the next 90 days and how much each renewal will cost.
 
 This plugin bundles the [contract management skill](skills/contract-management/SKILL.md) and Blueclause MCP connection. [Create a free account](https://blueclause.com/signup) or [join your team](https://blueclause.com/docs/members#accept-an-invitation).
 
@@ -43,7 +43,7 @@ copilot plugin install blueclause@blueclause
 
 - **VS Code** — Run **Chat: Install Plugin from Source** and paste `https://github.com/blueclause/plugins`.
 - **Cursor or Grok Build Agents Window** — For a [local install](https://docs.grok.com/build/agents-window/plugins), clone this repository into `~/.cursor/plugins/local/blueclause` and reload the window. Your organization must allow local plugins.
-- **Grok Terminal** — Run `grok plugin install https://github.com/blueclause/plugins`. Check `grok plugin details blueclause` for the skill and MCP server.
+- **Grok Terminal** — Run `grok plugin install https://github.com/blueclause/plugins`. Run `grok inspect --json` to check the skill and the plugin’s MCP server.
 - **Antigravity CLI** — Run `agy plugin install https://github.com/blueclause/plugins`.
 - **Gemini CLI (legacy)** — Run `gemini extensions install https://github.com/blueclause/plugins`.
 
