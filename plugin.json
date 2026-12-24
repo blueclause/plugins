@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blueclause",
-  "version": "1.1.0",
-  "description": "Find agreements, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
+  "version": "1.1.1",
+  "description": "Find contracts, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "author": {
     "name": "Blueclause",
     "email": "admin@blueclause.com",

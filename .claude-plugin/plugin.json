@@ -1,8 +1,8 @@
 {
   "name": "blueclause",
   "displayName": "Blueclause",
-  "version": "1.1.0",
-  "description": "Find agreements, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
+  "version": "1.1.1",
+  "description": "Find contracts, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "author": {
     "name": "Blueclause",
     "email": "admin@blueclause.com",
@@ -22,12 +22,6 @@
     "legal-operations",
     "procurement"
   ],
-  "mcpServers": {
-    "blueclause": {
-      "type": "http",
-      "url": "https://blueclause.com/api/mcp"
-    }
-  },
   "icon": "./assets/logo.png",
   "documentationUrl": "https://blueclause.com/docs/connect-agent",
   "supportUrl": "https://blueclause.com/imprint",

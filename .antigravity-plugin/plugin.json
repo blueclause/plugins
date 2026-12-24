@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "blueclause",
   "displayName": "Blueclause",
-  "version": "1.1.0",
-  "description": "Find agreements, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
+  "version": "1.1.1",
+  "description": "Find contracts, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "author": {
     "name": "Blueclause",
     "email": "admin@blueclause.com",

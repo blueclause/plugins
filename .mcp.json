@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blueclause": {
+      "type": "http",
+      "url": "https://blueclause.com/api/mcp"
+    }
+  }
+}
