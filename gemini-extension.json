@@ -1,6 +1,6 @@
 {
   "name": "blueclause",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Find contracts, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "mcpServers": {
     "blueclause": {
