@@ -4,11 +4,11 @@ The [skills repository](https://github.com/blueclause/skills) owns the instructi
 
 ## Update the skill
 
-The bundled [contract-management skill](https://github.com/blueclause/skills/blob/f43099ba0dc76d61de80c349ea02ed44e3e6f1bb/skills/contract-management/SKILL.md) comes from `blueclause/skills` v1.2.0. Copy the reviewed file unchanged. Check that its `metadata.version` equals the source tag without the leading `v`. Update the source link, tag and commit together. Verify the bundled file from the repository root.
+The bundled [contract-management skill](https://github.com/blueclause/skills/blob/7e8c5d1c584eb6f225b0a90156d293f20701912d/skills/contract-management/SKILL.md) comes from `blueclause/skills` v1.2.1. Copy the reviewed file unchanged. Check that its `metadata.version` equals the source tag without the leading `v`. Update the source link, tag and commit together. Verify the bundled file from the repository root.
 
 ```sh
-git fetch https://github.com/blueclause/skills.git refs/tags/v1.2.0
-test "$(git rev-parse 'FETCH_HEAD^{commit}')" = f43099ba0dc76d61de80c349ea02ed44e3e6f1bb &&
+git fetch https://github.com/blueclause/skills.git refs/tags/v1.2.1
+test "$(git rev-parse 'FETCH_HEAD^{commit}')" = 7e8c5d1c584eb6f225b0a90156d293f20701912d &&
   git show FETCH_HEAD:skills/contract-management/SKILL.md | cmp - skills/contract-management/SKILL.md
 ```
 

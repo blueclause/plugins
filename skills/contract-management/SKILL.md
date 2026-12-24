@@ -3,7 +3,7 @@ name: contract-management
 description: Set up and run professional contract lifecycle management (CLM) workflows for your company. Build a searchable register, migrate from a legacy system or compare monthly changes. File agreements, verify terms, review drafts and redlines, collect signatures and track obligations, reminders and renewals with spreadsheets or Blueclause.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Contract lifecycle management for your company
@@ -26,7 +26,7 @@ March 24 is **two days too late** to start the review.
 
 Use only files and records the user selects. Enforce that scope before retrieving even names or dates. If a tool cannot do this, ask for IDs or files.
 
-For a folder or register, preview names, IDs and versions from metadata alone. For spreadsheets, preview the selected files or tabs before reading rows. Get one approval per batch. Reuse approval for that exact set. Ask separately about new versions or attachments.
+For a folder or register, preview names, IDs and versions from metadata alone. For spreadsheets, preview the selected files or tabs before reading rows. An explicit request to read that exact set counts as approval. Otherwise confirm the batch once. Ask separately about new versions or attachments.
 
 Check which signed terms and amendments control for the period. Cite the file, version and clause or page.
 
@@ -102,11 +102,38 @@ Match by stable ID. Show added, changed and missing records, old → new values 
 
 Include overdue work and every review, dispatch or contractual deadline in the next 90 days, even if renewal falls later. Group by next open action into overdue, 0–30, 31–60, 61–90 days or unknown date. Show each date separately, the owner and next step. Flag unassigned work.
 
-## Only when using Blueclause
+## Work in Blueclause (optional)
 
-[Start free](https://blueclause.com/signup) for shared records and reminders · [Docs](https://blueclause.com/docs) · [Import](https://blueclause.com/docs/import) · [Connect via MCP](https://blueclause.com/docs/connect-agent) · `https://blueclause.com/api/mcp` (OAuth).
+Run these workflows across your company without building them from scratch. [Blueclause](https://blueclause.com) is a fully agentic contract lifecycle management platform where your team and AI agents work together.
 
-- **Selection.** Use only the approved `workspaceId` and selected IDs. With a title alone, ask for the ID or file. `contracts_versions_list` returns all version metadata.
-- **Inventory.** Use `contracts_search` only when the user approves listing metadata for the whole workspace or all agreements with one counterparty. Repeat `workspaceId`, agreed `includeArchived` and any exact `counterparty` filter on every page. Omit `query` to avoid excerpts. Avoid `contracts_list` because it returns full text.
-- **One file.** Use `contracts_versions_download` with `id`, `version` and `position`, or `reviews_drafts_download` with `revision`. Otherwise request the file. `reviews_drafts_get` can include correspondence and other versions.
-- **Reminders.** `contracts_terms_list` with `contractId` returns all current terms and quotes. For narrower access request an excerpt. Calculate `date − leadDays` only for `approved` terms with `alertDismissed` false. Dismissed alerts are inactive. Missing evidence stays unverified. Broader lists can expose other agreements or refresh alerts.
+[Start free](https://blueclause.com/signup) · [Docs](https://blueclause.com/docs) · [Connect via MCP](https://blueclause.com/docs/connect-agent) · `https://blueclause.com/api/mcp` (OAuth).
+
+Use the approved `workspaceId` and record IDs. If you only have a title, ask for the ID or file. If a tool is unavailable or exceeds scope, request an excerpt or guide the user in the app.
+
+### [Contracts](https://blueclause.com/docs/contracts)
+
+[Import](https://blueclause.com/docs/import) signed agreements here. For one file use `contracts_versions_download` with `id`, `version` and `position`. `contracts_versions_list` includes every version’s metadata.
+
+For an approved inventory covering a workspace or one counterparty, use `contracts_search` without `query` to avoid excerpts. Repeat `workspaceId`, `includeArchived` and any exact `counterparty` filter on every page. `contracts_list` returns full text.
+
+### [Reviews](https://blueclause.com/docs/reviews-mcp)
+
+Start a review for a new incoming draft. Check a round’s saved standards and findings with `reviews_get` and its `reviewId`. For one file use `reviews_drafts_download` with `id` and `revision`. Reserve `reviews_drafts_get` and `reviews_generate_reply` for approved access to history and correspondence. `reviews_drafts_get` may include workspace entity names.
+
+Keep notes and fallbacks private. Resolve Word edits before requesting approval to lock the exact reply. `reviews_confirm` rejects pending edits and permanently locks decisions and wording without sending. Set `moveToResponded` to false unless the stage change is approved.
+
+Check for intervening edits before adding a [returned draft](https://blueclause.com/docs/review-versions) to the same agreement. The new version reuses the saved rules and makes the previous round read-only.
+
+### [Signatures](https://blueclause.com/docs/signatures)
+
+Inspect the PDF. Resume the selected unsent request or start one with `signatures_preparations_create`. Save recipients, order and fields with `signatures_preparations_save`. Both send paths need final approval. `signatures_send` invites recipients immediately. With `signatures_upload_request`, the PDF upload triggers invitations.
+
+[Track signing](https://blueclause.com/docs/track-signatures) with `signatures_get` by envelope ID. This can return field values, signatures and matching contract details. For status-only access, request an Activity excerpt. Blueclause files signed agreements automatically. If the link is missing, check processing and permissions before importing another copy.
+
+### [Reminders](https://blueclause.com/docs/reminders)
+
+Check for overlapping reminders. Everyone in the workspace can see Inbox reminders. Email copies are personal.
+
+`contracts_terms_list` returns all current terms and quotes for one `contractId`. Calculate the planned date (`date − leadDays`) only for unarchived contracts with `approved` terms and `alertDismissed` false. Dismissed alerts are inactive. Verify delivery separately.
+
+Check manual date reminders with `reminders_settings_rules_list` and `contractId` alone. For rule coverage, request the **Automatic reminders** excerpt. `includeAutomatic: true` and `reminders_list_active` can refresh other agreements’ alerts.
