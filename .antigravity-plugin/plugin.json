@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "blueclause",
   "displayName": "Blueclause",
-  "version": "1.0.0",
-  "description": "Find contract clauses, compare redlines, check renewal deadlines and track signatures in your Blueclause workspace.",
+  "version": "1.1.0",
+  "description": "Find agreements, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "author": {
     "name": "Blueclause",
     "email": "admin@blueclause.com",
@@ -25,7 +25,7 @@
   ],
   "logo": "./assets/logo.png",
   "suggestedPrompts": [
-    "Which contracts need notice next month? Cite the clauses and flag late reminders.",
+    "Which contracts need notice in the next 90 days? Flag missing dates, late alerts and gaps in access.",
     "Help me select a contract and compare its returned draft with the version we sent. Which requests remain open?",
     "Which signature requests are waiting on someone? Show who acts next without sending reminders."
   ]

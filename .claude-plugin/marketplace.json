@@ -8,7 +8,7 @@
     {
       "name": "blueclause",
       "source": "./",
-      "description": "Find contract clauses, compare redlines, check renewal deadlines and track signatures in your Blueclause workspace."
+      "description": "Find agreements, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace."
     }
   ]
 }

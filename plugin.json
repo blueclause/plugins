@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blueclause",
-  "version": "1.0.0",
-  "description": "Find contract clauses, compare redlines, check renewal deadlines and track signatures in your Blueclause workspace.",
+  "version": "1.1.0",
+  "description": "Find agreements, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "author": {
     "name": "Blueclause",
     "email": "admin@blueclause.com",
@@ -27,7 +27,7 @@
       "interface": {
         "displayName": "Blueclause",
         "shortDescription": "Manage contracts and renewals",
-        "longDescription": "Find the clause behind a renewal deadline, compare a returned draft with the one you sent, and see who still needs to sign. Legal, finance and procurement teams can connect their Blueclause account and choose which workspaces to share. Select Read only for lookups. Available actions depend on workspace permissions and enabled features.",
+        "longDescription": "Find an agreement, verify a term against the signed copy and see what needs attention in the next 90 days. Compare drafts, track signatures and check renewal reminders. Connect your Blueclause account and choose which workspaces to share. Select Read only for lookups. Available actions depend on workspace permissions and enabled features.",
         "developerName": "Blueclause",
         "category": "Productivity",
         "capabilities": [
@@ -42,7 +42,7 @@
         "privacyPolicyURL": "https://blueclause.com/privacy",
         "termsOfServiceURL": "https://blueclause.com/terms",
         "defaultPrompt": [
-          "Which contracts need notice next month? Cite the clauses and flag late reminders.",
+          "Which contracts need notice in the next 90 days? Flag missing dates, late alerts and gaps in access.",
           "Help me select a contract and compare its returned draft with the version we sent. Which requests remain open?",
           "Which signature requests are waiting on someone? Show who acts next without sending reminders."
         ],

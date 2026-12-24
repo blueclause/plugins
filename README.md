@@ -6,9 +6,11 @@
   <a href="https://blueclause.com/docs">Docs</a>
 </p>
 
-[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management). Ask your assistant to find a clause, compare drafts, check renewal deadlines or see who still needs to sign.
+[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management). Ask your assistant which contracts need attention in the next 90 days, how much a renewal will cost or who still needs to sign.
 
-For your own files or an existing Blueclause MCP connection, [install the skill alone](https://github.com/blueclause/skills). To connect a workspace, use this plugin. It includes the [contract-management skill](skills/contract-management/SKILL.md) and MCP setup. Sign in, [create a free account](https://blueclause.com/signup) or [join your team](https://blueclause.com/docs/members#accept-an-invitation).
+This plugin bundles the [contract management skill](skills/contract-management/SKILL.md) and Blueclause MCP connection. [Create a free account](https://blueclause.com/signup) or [join your team](https://blueclause.com/docs/members#accept-an-invitation).
+
+Working with your own files, or already connected over MCP? [Get the standalone skill](https://github.com/blueclause/skills). It works with your folders and spreadsheet without an account.
 
 ## Install
 
@@ -48,13 +50,16 @@ copilot plugin install blueclause@blueclause
 2. Select your workspaces. Editors start with write access. For lookups, choose **Edit permissions → Read only → Apply permissions** before **Allow access**.
 3. Check that the expected workspace appears. If it’s missing, check your invited email and the workspaces you authorized. Name the workspace in your next request.
 
-**No sign-in prompt?** Open Blueclause in your assistant’s [MCP settings](https://blueclause.com/docs/connect-agent).
+**No sign-in prompt?** Authenticate the existing connection in your client.
 
+- **Claude Code** — Open `/mcp`, select Blueclause and choose **Authenticate**.
+- **Codex CLI** — Run `codex mcp login blueclause`.
+- **GitHub Copilot CLI** — Run `/mcp auth blueclause` in a session.
 - **Cursor** — Open **Customize**, search for `blueclause` and choose **Authenticate** under **MCPs**.
 - **Antigravity** — Open `/plugin` → **Installed → Blueclause → Sign in**.
 - **Gemini CLI** — Run `/mcp auth blueclause`.
 
-> In our Finance workspace, which agreements need notice next month? Cite each clause, flag late reminders and leave the records unchanged.
+> In our Finance workspace, which agreements need notice next month? Cite each clause. Flag agreements with missing dates, late reminders or gaps in access. Leave the records unchanged.
 
 ## Data and access
 
