@@ -1,4 +1,4 @@
-[![Blueclause agent plugins — checking signature status](.github/header.jpg)](https://blueclause.com)
+[![Blueclause agent plugins — checking signature status](https://raw.githubusercontent.com/blueclause/plugins/main/.github/header.jpg)](https://blueclause.com)
 
 <p align="center">
   <a href="https://blueclause.com"><strong>Blueclause</strong></a> &nbsp;·&nbsp;
