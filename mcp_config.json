@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "blueclause": {
+      "url": "https://blueclause.com/api/mcp"
+    }
+  }
+}

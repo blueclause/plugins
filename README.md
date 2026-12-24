@@ -1,0 +1,67 @@
+[![Blueclause agent plugins — checking signature status](.github/header.jpg)](https://blueclause.com)
+
+<p align="center">
+  <a href="https://blueclause.com"><strong>Blueclause</strong></a> &nbsp;·&nbsp;
+  <a href="https://blueclause.com/signup">Sign up free</a> &nbsp;·&nbsp;
+  <a href="https://blueclause.com/docs">Docs</a>
+</p>
+
+[Blueclause](https://blueclause.com) is a [Contract Lifecycle Management (CLM) platform](https://blueclause.com/product/contract-management). Ask your assistant to find a clause, compare drafts, check renewal deadlines or see who still needs to sign.
+
+For your own files or an existing Blueclause MCP connection, [install the skill alone](https://github.com/blueclause/skills). To connect a workspace, use this plugin. It includes the [contract-management skill](skills/contract-management/SKILL.md) and MCP setup. Sign in, [create a free account](https://blueclause.com/signup) or [join your team](https://blueclause.com/docs/members#accept-an-invitation).
+
+## Install
+
+Choose one method for your assistant. Start a new session after installing.
+
+### Claude Code
+
+```sh
+claude plugin marketplace add blueclause/plugins
+claude plugin install blueclause@blueclause
+```
+
+### Codex
+
+```sh
+codex plugin marketplace add blueclause/plugins
+codex plugin add blueclause@blueclause
+```
+
+### GitHub Copilot CLI
+
+```sh
+copilot plugin marketplace add blueclause/plugins
+copilot plugin install blueclause@blueclause
+```
+
+### Other clients
+
+- **VS Code** — Run **Chat: Install Plugin from Source** and paste `https://github.com/blueclause/plugins`.
+- **Cursor or Grok Build** — For a [local install](https://docs.grok.com/build/agents-window/plugins), clone this repository into `~/.cursor/plugins/local/blueclause` and reload the window. Your organization must allow local plugins.
+- **Antigravity CLI** — Run `agy plugin install https://github.com/blueclause/plugins`.
+- **Gemini CLI (legacy)** — Run `gemini extensions install https://github.com/blueclause/plugins`.
+
+## Connect and verify
+
+1. Ask “Which Blueclause workspaces can you access?” Sign in when prompted.
+2. Select your workspaces. Editors start with write access. For lookups, choose **Edit permissions → Read only → Apply permissions** before **Allow access**.
+3. Check that the expected workspace appears. If it’s missing, check your invited email and the workspaces you authorized. Name the workspace in your next request.
+
+**No sign-in prompt?** Open Blueclause in your assistant’s [MCP settings](https://blueclause.com/docs/connect-agent).
+
+- **Cursor** — Open **Customize**, search for `blueclause` and choose **Authenticate** under **MCPs**.
+- **Antigravity** — Open `/plugin` → **Installed → Blueclause → Sign in**.
+- **Gemini CLI** — Run `/mcp auth blueclause`.
+
+> In our Finance workspace, which agreements need notice next month? Cite each clause, flag late reminders and leave the records unchanged.
+
+## Data and access
+
+Your assistant sends tool arguments to `https://blueclause.com/api/mcp`. Results can include full contracts, files and member details. Write access can change records, share files or email signers. [Review or revoke access](https://blueclause.com/docs/connect-agent#change-access) in **Settings → MCP**.
+
+[Privacy](https://blueclause.com/privacy) · [Terms](https://blueclause.com/terms) · [Support](https://blueclause.com/imprint)
+
+## License
+
+The plugin and skill are [MIT licensed](LICENSE). Blueclause reserves its name, logo and artwork.

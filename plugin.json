@@ -1,0 +1,55 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blueclause",
+  "version": "1.0.0",
+  "description": "Find contract clauses, compare redlines, check renewal deadlines and track signatures in your Blueclause workspace.",
+  "author": {
+    "name": "Blueclause",
+    "email": "admin@blueclause.com",
+    "url": "https://blueclause.com"
+  },
+  "homepage": "https://blueclause.com",
+  "repository": "https://github.com/blueclause/plugins",
+  "license": "MIT",
+  "keywords": [
+    "contract-management",
+    "contract-lifecycle-management",
+    "clm",
+    "contract-review",
+    "redlines",
+    "renewals",
+    "electronic-signatures",
+    "legal-operations",
+    "procurement"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Blueclause",
+        "shortDescription": "Manage contracts and renewals",
+        "longDescription": "Find the clause behind a renewal deadline, compare a returned draft with the one you sent, and see who still needs to sign. Legal, finance and procurement teams can connect their Blueclause account and choose which workspaces to share. Select Read only for lookups. Available actions depend on workspace permissions and enabled features.",
+        "developerName": "Blueclause",
+        "category": "Productivity",
+        "capabilities": [
+          "Search contracts",
+          "Check renewal deadlines",
+          "Manage reminders",
+          "Compare drafts",
+          "Track signature requests"
+        ],
+        "websiteURL": "https://blueclause.com",
+        "supportURL": "https://blueclause.com/imprint",
+        "privacyPolicyURL": "https://blueclause.com/privacy",
+        "termsOfServiceURL": "https://blueclause.com/terms",
+        "defaultPrompt": [
+          "Which contracts need notice next month? Cite the clauses and flag late reminders.",
+          "Help me select a contract and compare its returned draft with the version we sent. Which requests remain open?",
+          "Which signature requests are waiting on someone? Show who acts next without sending reminders."
+        ],
+        "brandColor": "#244CFF",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

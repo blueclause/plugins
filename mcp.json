@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "blueclause": {
+      "type": "streamable-http",
+      "url": "https://blueclause.com/api/mcp"
+    }
+  }
+}

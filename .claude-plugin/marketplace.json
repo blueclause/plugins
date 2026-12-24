@@ -1,0 +1,14 @@
+{
+  "name": "blueclause",
+  "description": "Contract lifecycle management with Blueclause.",
+  "owner": {
+    "name": "Blueclause"
+  },
+  "plugins": [
+    {
+      "name": "blueclause",
+      "source": "./",
+      "description": "Find contract clauses, compare redlines, check renewal deadlines and track signatures in your Blueclause workspace."
+    }
+  ]
+}

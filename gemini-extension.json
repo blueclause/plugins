@@ -1,0 +1,10 @@
+{
+  "name": "blueclause",
+  "version": "1.0.0",
+  "description": "Find contract clauses, compare redlines, check renewal deadlines and track signatures in your Blueclause workspace.",
+  "mcpServers": {
+    "blueclause": {
+      "httpUrl": "https://blueclause.com/api/mcp"
+    }
+  }
+}
