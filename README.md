@@ -62,7 +62,18 @@ copilot plugin install blueclause@blueclause
 - **Antigravity** — Open `/plugin` → **Installed → Blueclause → Sign in**.
 - **Gemini CLI** — Run `/mcp auth blueclause`.
 
-> In our Finance workspace, which agreements need notice next month? Cite each clause. Flag agreements with missing dates, late reminders or gaps in access. Leave the records unchanged.
+> In our Finance workspace, check these selected signed agreements and amendments. Which need notice next month? Cite each clause. Flag missing dates, late reminders and gaps in access.
+
+## Work in Blueclause
+
+The skill prepares changes for review. Choose the exact files and versions to use, then apply approved changes in Blueclause.
+
+| Module | Ask your assistant | Finish in Blueclause |
+| --- | --- | --- |
+| [Contracts](https://blueclause.com/docs/contracts) | Match an order to its master agreement, flag duplicates and check extracted terms against the signed copies. | [Import](https://blueclause.com/docs/import) the missing agreements and confirm uncertain terms. |
+| [Reviews](https://blueclause.com/docs/reviews-mcp) | Compare two selected drafts. Show what changed, which requests remain open and any unrelated edits. | Review each decision and the exact reply before locking it. Keep internal fallbacks private. [Add the next revision](https://blueclause.com/docs/review-versions) to the same review. |
+| [Signatures](https://blueclause.com/docs/signatures) | Check the signing copy against the approved version. Map each field to a signer and flag changes. | Confirm the files, recipients and signing order before sending. [Track completion](https://blueclause.com/docs/track-signatures) and check the executed copy. |
+| [Reminders](https://blueclause.com/docs/reminders) | Work back from notice deadlines and compare the proposed schedule with saved reminders. | Check recipients, time zones and channels. Verify that each intended reminder is active once. |
 
 ## Data and access
 
