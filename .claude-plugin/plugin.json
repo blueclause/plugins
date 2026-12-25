@@ -22,7 +22,7 @@
     "legal-operations",
     "procurement"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://blueclause.com/docs/connect-agent",
   "supportUrl": "https://blueclause.com/imprint",
   "privacyPolicyUrl": "https://blueclause.com/privacy",
