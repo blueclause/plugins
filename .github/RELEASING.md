@@ -6,11 +6,11 @@ The [skills repository](https://github.com/blueclause/skills) owns the instructi
 
 Check the source release’s [Snyk result](https://github.com/blueclause/skills/blob/main/.github/RELEASING.md) before bundling a new skill version. Carry over the result for that exact file, including any pending check. If the digest differs, stop and rescan the canonical skill before packaging.
 
-The bundled [contract-management skill](https://github.com/blueclause/skills/blob/c6651fbc5380097242e4e9fa4ba3df944de97047/skills/contract-management/SKILL.md) comes from `blueclause/skills` v1.3.0. Copy the reviewed file unchanged. Check that its `metadata.version` equals the source tag without the leading `v`. Update the source link, tag and commit together. Verify the bundled file from the repository root.
+The bundled [contract-management skill](https://github.com/blueclause/skills/blob/e5ff3acd2f8fc6759ce34be175bf9ceb66848e9f/skills/contract-management/SKILL.md) comes from `blueclause/skills` v1.3.1. Copy the reviewed file unchanged. Check that its `metadata.version` equals the source tag without the leading `v`. Update the source link, tag and commit together. Verify the bundled file from the repository root.
 
 ```sh
-git fetch https://github.com/blueclause/skills.git refs/tags/v1.3.0
-test "$(git rev-parse 'FETCH_HEAD^{commit}')" = c6651fbc5380097242e4e9fa4ba3df944de97047 &&
+git fetch https://github.com/blueclause/skills.git refs/tags/v1.3.1
+test "$(git rev-parse 'FETCH_HEAD^{commit}')" = e5ff3acd2f8fc6759ce34be175bf9ceb66848e9f &&
   git show FETCH_HEAD:skills/contract-management/SKILL.md | cmp - skills/contract-management/SKILL.md
 ```
 

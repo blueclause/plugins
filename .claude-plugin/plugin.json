@@ -1,7 +1,7 @@
 {
   "name": "blueclause",
   "displayName": "Blueclause",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Find contracts, verify terms, compare drafts, track signatures and catch renewal deadlines in your Blueclause workspace.",
   "author": {
     "name": "Blueclause",
